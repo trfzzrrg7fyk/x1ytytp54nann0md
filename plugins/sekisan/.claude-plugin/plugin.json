@@ -1,7 +1,7 @@
 {
   "name": "sekisan",
   "displayName": "ESTIMATE",
-  "version": "5.3.3",
+  "version": "5.5.0",
   "description": "図面の積算。会話の Claude が全体を判断し、シートごとの作業係を同時に走らせて図面の PDF を読み（拡大して）、読み取りと線を ESTIMATE に格納し、測る・数える・集計して書き出すまでを一つの依頼で行う（用途は問わない）。",
   "author": { "name": "ESTIMATE" },
   "homepage": "https://d1klg8wrkbyzy2.cloudfront.net/",
