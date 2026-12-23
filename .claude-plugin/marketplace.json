@@ -7,11 +7,6 @@
       "name": "sekisan",
       "source": "./plugins/sekisan",
       "description": "図面の PDF を Claude が読み、線を引いて長さを測り、数を数えて、集計して書き出す"
-    },
-    {
-      "name": "haikan",
-      "source": "./plugins/haikan",
-      "description": "管工事の図面の PDF を Claude が読み、配管の長さ・材質・口径・保温と、弁・器具・機器の個数を拾う"
     }
   ]
 }
