@@ -1,0 +1,12 @@
+{
+  "name": "estimate",
+  "description": "ESTIMATE（図面の積算）の Claude プラグイン",
+  "owner": { "name": "ESTIMATE" },
+  "plugins": [
+    {
+      "name": "sekisan",
+      "source": "./plugins/sekisan",
+      "description": "図面の PDF を Claude が読み、線を引いて長さを測り、数を数えて、集計して書き出す"
+    }
+  ]
+}

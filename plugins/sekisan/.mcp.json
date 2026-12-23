@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sekisan": {
+      "type": "http",
+      "url": "https://d1klg8wrkbyzy2.cloudfront.net/mcp",
+      "oauth": { "callbackPort": 53682 }
+    }
+  }
+}
